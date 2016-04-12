@@ -1,10 +1,15 @@
-# **Tests** *@ 11/04/2016 19:15:50*
-:green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::heart::heart::heart::heart::heart::heart::heart::heart::heart:  
+# **Tests** *@ 12/04/2016 07:53:40*
+:green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::heart::heart::heart::heart::heart::heart::heart::heart:  
   
-> :green_heart: Tests Passed: **56** :heart: Tests Failed: **32**  
+> :green_heart: Tests Passed: **58** :heart: Tests Failed: **30**  
 > :yellow_heart: Total Skipped: **0** Total Executed: **88**  
   
 ---
+:heart: 
+**Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest**  
+> Test method Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
 :heart: 
 **Almond.SQLDriver.Tests.ConnectionTests.ConnectionTimeoutTest**  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.ConnectionTimeoutTest threw exception:   
@@ -42,72 +47,64 @@ System.NotImplementedException: The method or operation is not implemented.
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.CommandTextTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.CommandTimeoutTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.CommandTypeTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.ConnectionTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.ParametersTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.TransactionTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.UpdatedRowSourceTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.CancelTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.CreateParameterTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.DisposeTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.ExecuteNonQueryTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.ExecuteReaderTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.ExecuteScalarTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.CommandTests.PrepareTest**  
-> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.ArgumentException: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0..
+> Class Initialization method Almond.SQLDrvier.Tests.CommandTests.ClassInitialize threw exception. System.NotImplementedException: System.NotImplementedException: The method or operation is not implemented..
 
 :heart: 
 **Almond.SQLDrvier.Tests.MySQLDriverExceptionTests.Test**  
 > Test method Almond.SQLDrvier.Tests.MySQLDriverExceptionTests.Test threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.ProtocolDriver.Tests.ProtocolDriverTests.CreatePacketTest**  
-> Class Initialization method Almond.ProtocolDriver.Tests.ProtocolDriverTests.ClassInitialize threw exception. Almond.SQLDriver.MySQLDriverException: Almond.SQLDriver.MySQLDriverException: Connection string must include a username.
-
-:heart: 
-**Almond.ProtocolDriver.Tests.ProtocolDriverTests.DisposeTest**  
-> Class Initialization method Almond.ProtocolDriver.Tests.ProtocolDriverTests.ClassInitialize threw exception. Almond.SQLDriver.MySQLDriverException: Almond.SQLDriver.MySQLDriverException: Connection string must include a username.
 
 :heart: 
 **Almond.ProtocolDriver.Tests.ProtocolExceptionTests.Test**  
@@ -144,11 +141,6 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.ProtocolDriver.Packets.Tests.HandshakeResponseTests.Test threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest**  
-> Test method Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
 :green_heart: 
 **Almond.SQLDriver.Tests.ConnectionTests.ConnectionStringTest**  
 :green_heart: 
@@ -175,6 +167,10 @@ System.NotImplementedException: The method or operation is not implemented.
 **Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.DatabaseTest**  
 :green_heart: 
 **Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.DefaultsTest**  
+:green_heart: 
+**Almond.ProtocolDriver.Tests.ProtocolDriverTests.CreatePacketTest**  
+:green_heart: 
+**Almond.ProtocolDriver.Tests.ProtocolDriverTests.DisposeTest**  
 :green_heart: 
 **Almond.LineDriver.Tests.TCPLineDriverTests.ChunkReaderTest**  
 :green_heart: 
