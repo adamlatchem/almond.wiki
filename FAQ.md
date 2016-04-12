@@ -1,7 +1,7 @@
 # FAQ
 
 _Is your code tested?_  
-Yes
+Yes :arrow_forward: [[Tests]]
 
 _Are you using TDD?_  
 No
