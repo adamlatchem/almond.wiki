@@ -1,281 +1,187 @@
-# **Tests** *@ 14/04/2016 07:32:33*
+# **Tests** *@ 15/04/2016 07:49:48*
 :green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::heart::heart::heart::heart::heart::heart::heart:  
   
-> :green_heart: Tests Passed: **67** :heart: Tests Failed: **28**  
-> :yellow_heart: Total Skipped: **0** Total Executed: **95**  
+> :green_heart: Tests Passed: **68** :heart: Tests Failed: **28**  
+> :yellow_heart: Total Skipped: **0** Total Executed: **96**  
   
 ---
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.ConnectionTimeoutTest**  
+:heart: **Almond.SQLDriver.Tests.DataReaderTests.TODO** 52ms  
+> Test method Almond.SQLDriver.Tests.DataReaderTests.TODO threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTimeoutTest** 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.CommandTimeoutTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTypeTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.CommandTypeTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.ParametersTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.ParametersTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.TransactionTest** 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.TransactionTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.UpdatedRowSourceTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.UpdatedRowSourceTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.CancelTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.CancelTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.CreateParameterTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.CreateParameterTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteNonQueryTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.ExecuteNonQueryTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteReaderTest** 4ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.ExecuteReaderTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteScalarTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.ExecuteScalarTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.CommandTests.PrepareTest** < 1ms  
+> Test method Almond.SQLDriver.Tests.CommandTests.PrepareTest threw exception:   
+System.NotImplementedException: The method or operation is not implemented.
+
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.ConnectionTimeoutTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.ConnectionTimeoutTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.DatabaseTest**  
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.DatabaseTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.DatabaseTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest**  
-> Test method Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.StateTest**  
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.StateTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.StateTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.BeginTransactionTest**  
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.BeginTransactionTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.BeginTransactionTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.ChangeDatabaseTest**  
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.ChangeDatabaseTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.ChangeDatabaseTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.ExecuteReaderTest**  
+:heart: **Almond.SQLDriver.Tests.ConnectionTests.ExecuteReaderTest** < 1ms  
 > Test method Almond.SQLDriver.Tests.ConnectionTests.ExecuteReaderTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.CommandTimeoutTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.CommandTimeoutTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.CommandTypeTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.CommandTypeTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ParametersTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.ParametersTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.TransactionTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.TransactionTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.UpdatedRowSourceTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.UpdatedRowSourceTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.CancelTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.CancelTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.CreateParameterTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.CreateParameterTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ExecuteNonQueryTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.ExecuteNonQueryTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ExecuteReaderTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.ExecuteReaderTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ExecuteScalarTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.ExecuteScalarTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.SQLDrvier.Tests.CommandTests.PrepareTest**  
-> Test method Almond.SQLDrvier.Tests.CommandTests.PrepareTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: 
-**Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest**  
+:heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest** 1ms  
 > Test method Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.ColumnDefinitionTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.ColumnDefinitionTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.ColumnDefinitionTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.COM_QUERYTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.COM_QUERYTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.COM_QUERYTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.COM_QUITTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.COM_QUITTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.COM_QUITTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.ResultTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.ResultTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.ResultTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.OKTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.OKTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.OKTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.ERRTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.ERRTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.ERRTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.GenericTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.GenericTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.GenericTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.ServerHandshakeTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.ServerHandshakeTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.ServerHandshakeTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: 
-**Almond.ProtocolDriver.Packets.Tests.HandshakeResponseTests.TODO**  
+:heart: **Almond.ProtocolDriver.Packets.Tests.HandshakeResponseTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Packets.Tests.HandshakeResponseTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:green_heart: 
-**Almond.IntegrationTests.BasicFeatureTests.ConnectionTest**  
-:green_heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.ConnectionStringTest**  
-:green_heart: 
-**Almond.IntegrationTests.BasicFeatureTests.IPv4ConnectionTest**  
-:green_heart: 
-**Almond.IntegrationTests.BasicFeatureTests.IPv6ConnectionTest**  
-:green_heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.CloseTest**  
-:green_heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.CreateCommandTest**  
-:green_heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.OpenTest**  
-:green_heart: 
-**Almond.SQLDriver.Tests.ConnectionTests.DisposeTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.CommandTests.CommandTextTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ConnectionTest0**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.CommandTests.ConnectionTest1**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.CommandTests.DisposeTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.NullConnectionStringTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.SimpleConnectionStringTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.ConnectionStringCleanupTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.BadConnectionStringThrowsExceptionTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.HostnameTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.PortTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.UsernameTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.PasswordTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.DatabaseTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.ConnectionStringBuilderTests.DefaultsTest**  
-:green_heart: 
-**Almond.SQLDrvier.Tests.SQLDriverExceptionTests.CtorTest**  
-:green_heart: 
-**Almond.ProtocolDriver.Tests.ProtocolDriverTests.CreatePacketTest**  
-:green_heart: 
-**Almond.ProtocolDriver.Tests.ProtocolDriverTests.DisposeTest**  
-:green_heart: 
-**Almond.ProtocolDriver.Tests.ProtocolExceptionTests.CtorTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.TCPLineDriverTests.ChunkReaderTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.TCPLineDriverTests.ChunkWriterTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.TCPLineDriverTests.DisposeTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.TCPLineDriverTests.SendChunkTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.TCPLineDriverTests.TCPLineDriverTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.StartNewPacketTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.AddChunkTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.SkipTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.PeekByteTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadByteTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt1Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt2Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt3Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt4Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt8Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyIntLenEncTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringFixTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringNullTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringLenEncTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringEOFTest0**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringEOFTest1**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.BytesToStringTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadTextFixTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadTextNullTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadTextLenEncTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkReaderTests.ReadTextEOFTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.NewChunkTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WrittenSoFarTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.ExportChunkTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.FillTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteByteTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt1Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt2Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt3Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt4Test**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyStringFixTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteMyStringNullTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.StringToBytesTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteTextFixTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.ChunkWriterTests.WriteTextNullTest**  
-:green_heart: 
-**Almond.LineDriver.Tests.LineDriverExceptionTests.LineDriverExceptionTest**  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.ConnectionTest** 323ms :zzz:  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv4ConnectionTest** 37ms  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv6ConnectionTest** 22ms  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest** 48ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.CommandTextTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.ConnectionTest0** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.ConnectionTest1** 29ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.DisposeTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.NullConnectionStringTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.SimpleConnectionStringTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.ConnectionStringCleanupTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.BadConnectionStringThrowsExceptionTest** 2ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.HostnameTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.PortTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.UsernameTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.PasswordTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.DatabaseTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.DefaultsTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.ConnectionStringTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.CloseTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.CreateCommandTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.OpenTest** 5ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.DisposeTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.SQLDriverExceptionTests.CtorTest** < 1ms  
+:green_heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.CreatePacketTest** < 1ms  
+:green_heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.DisposeTest** 2ms  
+:green_heart: **Almond.ProtocolDriver.Tests.ProtocolExceptionTests.CtorTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.ChunkReaderTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.ChunkWriterTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.DisposeTest** 1ms  
+:green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.SendChunkTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.TCPLineDriverTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.StartNewPacketTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.AddChunkTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.SkipTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.PeekByteTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadByteTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt1Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt2Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt3Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt4Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyInt8Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyIntLenEncTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringFixTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringNullTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringLenEncTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringEOFTest0** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadMyStringEOFTest1** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.BytesToStringTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextFixTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextNullTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextLenEncTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextEOFTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.NewChunkTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WrittenSoFarTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.ExportChunkTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.FillTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteByteTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt1Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt2Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt3Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyInt4Test** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyStringFixTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteMyStringNullTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.StringToBytesTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteTextFixTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.WriteTextNullTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.LineDriverExceptionTests.LineDriverExceptionTest** < 1ms  
