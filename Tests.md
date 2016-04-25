@@ -1,7 +1,7 @@
-# **Tests** *@ 22/04/2016 17:33:00*
-:green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::heart::heart::heart::heart::heart::heart::heart::heart::heart::heart:  
+# **Tests** *@ 25/04/2016 08:58:24*
+:green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::green_heart::heart::heart::heart::heart:  
   
-> :green_heart: Tests Passed: **71** :heart: Tests Failed: **55**  
+> :green_heart: Tests Passed: **101** :heart: Tests Failed: **25**  
 > :yellow_heart: Total Skipped: **0** Total Executed: **126**  
   
 ---
@@ -45,10 +45,6 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.ProtocolDriver.Tests.MappingTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest** 2ms  
-> Test method Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
 :heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.TODO** < 1ms  
 > Test method Almond.ProtocolDriver.Tests.ProtocolDriverTests.TODO threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
@@ -57,11 +53,11 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.SQLDriver.Tests.CommandTests.CancelTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTimeoutTest** 59ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTimeoutTest** 33ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.CommandTimeoutTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTypeTest** < 1ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.CommandTypeTest** 1ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.CommandTypeTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
@@ -69,23 +65,15 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.SQLDriver.Tests.CommandTests.CreateParameterTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteNonQueryTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.CommandTests.ExecuteNonQueryTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteReaderTest** 4ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteReaderTest** 3ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.ExecuteReaderTest threw exception:   
 System.NotImplementedException: Unimplemented command behavior CloseConnection
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteScalarTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.CommandTests.ExecuteScalarTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.CommandTests.ParametersTest** < 1ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.ParametersTest** 1ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.ParametersTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.PrepareTest** < 1ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.PrepareTest** 1ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.PrepareTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
@@ -93,7 +81,7 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.SQLDriver.Tests.CommandTests.TransactionTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.CommandTests.UpdatedRowSourceTest** < 1ms  
+:heart: **Almond.SQLDriver.Tests.CommandTests.UpdatedRowSourceTest** 1ms  
 > Test method Almond.SQLDriver.Tests.CommandTests.UpdatedRowSourceTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
@@ -117,118 +105,10 @@ System.NotImplementedException: The method or operation is not implemented.
 > Test method Almond.SQLDriver.Tests.ConnectionTests.StateTest threw exception:   
 System.NotImplementedException: The method or operation is not implemented.
 
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.DisposeTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.DisposeTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetBooleanTest** 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetBooleanTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetBytesTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetBytesTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetByteTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetByteTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetCharsTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetCharsTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetCharTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetCharTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDataTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetDataTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDataTypeNameTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetDataTypeNameTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDateTimeTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetDateTimeTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDecimalTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetDecimalTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDoubleTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetDoubleTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetFieldTypeTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetFieldTypeTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetFloatTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetFloatTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetGuidTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetGuidTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt16Test** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetInt16Test threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt32Test** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetInt32Test threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt64Test** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetInt64Test threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetNameTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetNameTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetOrdinalTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetOrdinalTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetSchemaTableTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetSchemaTableTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetStringTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetStringTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetValuesTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetValuesTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.GetValueTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.GetValueTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.IsDBNullTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.IsDBNullTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.NextResultTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.NextResultTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.PropertiesTest** 23ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.PropertiesTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:heart: **Almond.SQLDriver.Tests.DataReaderTests.ReadTest** < 1ms  
-> Test method Almond.SQLDriver.Tests.DataReaderTests.ReadTest threw exception:   
-System.NotImplementedException: The method or operation is not implemented.
-
-:green_heart: **Almond.IntegrationTests.BasicFeatureTests.ConnectionTest** 184ms :zzz:  
-:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv4ConnectionTest** 6ms  
-:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv6ConnectionTest** 8ms  
-:green_heart: **Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest** 109ms :zzz:  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.ConnectionTest** 291ms :zzz:  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv4ConnectionTest** 10ms  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.IPv6ConnectionTest** 17ms  
+:green_heart: **Almond.IntegrationTests.BasicFeatureTests.SelectStatementTest** 164ms :zzz:  
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.AddChunkTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.BytesToStringTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ChunkReaderTest** < 1ms  
@@ -250,7 +130,7 @@ System.NotImplementedException: The method or operation is not implemented.
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextLenEncTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.ReadTextNullTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.SkipTest** < 1ms  
-:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.StartNewPacketTest** < 1ms  
+:green_heart: **Almond.LineDriver.Tests.ChunkReaderTests.StartNewPacketTest** 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.ExportChunkTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.FillTest** < 1ms  
 :green_heart: **Almond.LineDriver.Tests.ChunkWriterTests.NewChunkTest** < 1ms  
@@ -273,12 +153,15 @@ System.NotImplementedException: The method or operation is not implemented.
 :green_heart: **Almond.LineDriver.Tests.TCPLineDriverTests.TCPLineDriverTest** < 1ms  
 :green_heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.CreatePacketTest** < 1ms  
 :green_heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.DisposeTest** 2ms  
+:green_heart: **Almond.ProtocolDriver.Tests.ProtocolDriverTests.ExecuteQueryTest** 5ms  
 :green_heart: **Almond.ProtocolDriver.Tests.ProtocolExceptionTests.CtorTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.CommandTests.CommandTextTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.CommandTests.ConnectionTest0** < 1ms  
-:green_heart: **Almond.SQLDriver.Tests.CommandTests.ConnectionTest1** 29ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.ConnectionTest1** 36ms  
 :green_heart: **Almond.SQLDriver.Tests.CommandTests.DisposeTest** < 1ms  
-:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.BadConnectionStringThrowsExceptionTest** 4ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteNonQueryTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.CommandTests.ExecuteScalarTest** 33ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.BadConnectionStringThrowsExceptionTest** 2ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.ConnectionStringCleanupTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.DatabaseTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.DefaultsTest** < 1ms  
@@ -286,13 +169,40 @@ System.NotImplementedException: The method or operation is not implemented.
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.NullConnectionStringTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.PasswordTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.PortTest** < 1ms  
-:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.SimpleConnectionStringTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.SimpleConnectionStringTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionStringBuilderTests.UsernameTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionTests.CloseTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionTests.ConnectionStringTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionTests.CreateCommandTest** < 1ms  
 :green_heart: **Almond.SQLDriver.Tests.ConnectionTests.DisposeTest** < 1ms  
-:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.ExecuteReaderTest** 11ms  
-:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.OpenTest** 5ms  
-:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.CloseTest** 6ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.ExecuteReaderTest** 10ms  
+:green_heart: **Almond.SQLDriver.Tests.ConnectionTests.OpenTest** 21ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.CloseTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.DisposeTest** 2ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetBooleanTest** 99ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetBytesTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetByteTest** 2ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetCharsTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetCharTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDataTest** 3ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDataTypeNameTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDateTimeTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDecimalTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetDoubleTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetFieldTypeTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetFloatTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetGuidTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt16Test** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt32Test** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetInt64Test** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetNameTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetOrdinalTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetSchemaTableTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetStringTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetValuesTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.GetValueTest** 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.IsDBNullTest** < 1ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.NextResultTest** 5ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.PropertiesTest** 5ms  
+:green_heart: **Almond.SQLDriver.Tests.DataReaderTests.ReadTest** 1ms  
 :green_heart: **Almond.SQLDriver.Tests.SQLDriverExceptionTests.CtorTest** < 1ms  
