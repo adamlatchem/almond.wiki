@@ -7,4 +7,4 @@
 [MySQL Client/Server protocol specification](https://dev.mysql.com/doc/internals/en/client-server-protocol.html)
 
 ## Example Implementations
-[Connector/NET](http://dev.mysql.com/downloads/connector/net/)
+[Connector/NET](https://github.com/mysql/mysql-connector-net)
